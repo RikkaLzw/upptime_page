@@ -11,12 +11,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 551,
-    "timeDay": 506,
-    "timeWeek": 1328,
-    "timeMonth": 1591,
+    "timeDay": 473,
+    "timeWeek": 1341,
+    "timeMonth": 1590,
     "timeYear": 552,
     "dailyMinutesDown": {
-      "2025-12-26": 64,
       "2026-07-17": 330
     }
   },
@@ -32,12 +31,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 249,
-    "timeDay": 190,
-    "timeWeek": 154,
-    "timeMonth": 228,
+    "timeDay": 195,
+    "timeWeek": 158,
+    "timeMonth": 227,
     "timeYear": 191,
     "dailyMinutesDown": {
-      "2025-12-26": 28,
       "2026-03-08": 42,
       "2026-07-17": 66
     }
@@ -54,9 +52,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 393,
-    "timeDay": 455,
-    "timeWeek": 289,
-    "timeMonth": 674,
+    "timeDay": 378,
+    "timeWeek": 304,
+    "timeMonth": 672,
     "timeYear": 331,
     "dailyMinutesDown": {
       "2026-07-17": 153
@@ -68,18 +66,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/tz.leeup.net.ico",
     "slug": "leeup-monitor",
     "status": "up",
-    "uptime": "94.64%",
+    "uptime": "94.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.10%",
-    "uptimeYear": "95.64%",
+    "uptimeYear": "95.91%",
     "time": 458,
-    "timeDay": 533,
-    "timeWeek": 529,
+    "timeDay": 429,
+    "timeWeek": 496,
     "timeMonth": 476,
-    "timeYear": 437,
+    "timeYear": 438,
     "dailyMinutesDown": {
-      "2025-12-26": 316,
       "2026-01-31": 29,
       "2026-02-22": 29,
       "2026-03-18": 53,
